@@ -21,8 +21,8 @@ services:
       - "443:443/udp"
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile:ro
-        - caddy_data:/data
-        - caddy_config:/config
+      - caddy_data:/data
+      - caddy_config:/config
 
   # nginx:
   #   image: nginx:alpine
